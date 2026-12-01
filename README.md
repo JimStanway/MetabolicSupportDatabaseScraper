@@ -1,7 +1,6 @@
 # MetabolicSupportDatabaseScraper
-A small solution created for Metabolic Support UK. Takes files from the WHO Mortailty Database, scrapes them for info, then compares mortality rates between different diseases and age, sex, and location ranges.
 
-This app was designed for use with the WHO Mortality database (https://dmdbapp.ddnsfree.com/) - Specifically the "A" sheets (Comparisons between various causes of death in one selected country)
+This app was developed for Metabolic Support UK, and designed for use with the WHO Mortality database (https://dmdbapp.ddnsfree.com/) - Specifically the "A" sheets (Comparisons between various causes of death in one selected country)
 
 How to use:
 - Download an excel file from the WMD and drop it into the "sheets" folder. It will be renamed automatically when "WHO Database Parser.exe" opens
