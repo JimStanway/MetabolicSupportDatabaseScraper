@@ -3,7 +3,7 @@
 This app was developed for Metabolic Support UK, and designed for use with the WHO Mortality database (https://dmdbapp.ddnsfree.com/) - Specifically the "A" sheets (Comparisons between various causes of death in one selected country)
 
 How to use:
-- Download an excel file from the WMD and drop it into the "sheets" folder. It will be renamed automatically when "WHO Database Parser.exe" opens
+- Download an excel file from the WMD and drop it into the "sheets" folder. It will be renamed automatically.
 - Select the year, age range, and sex, as well as the ICD code you want to compare
 - Select "Load Matching Files", then select the countries you want to compare from the list.
 - Select "Run Comparison & Export"
